@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BANGX Creative and Marketing Agency — Built in Bengaluru. Built for Growth.</title>
+  <meta name="description" content="BANGX is Bengaluru's premium digital creative agency. We build brands, websites, and digital systems that drive real growth for startups and businesses." />
+  <meta property="og:title" content="BANGX Creative and Marketing Agency" />
+  <meta property="og:description" content="Built in Bengaluru. Built for growth. Premium branding, web design, and digital strategy." />
+  <meta name="theme-color" content="#0B0B0F" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+<!-- ==============================
+     THANK YOU POPUP (Case 4)
+============================== -->
+<div id="thankYouPopup" class="popup-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="popup-box">
+    <div class="popup-icon">🙌</div>
+    <h3 class="popup-title">Thank You for Reaching Out!</h3>
+    <p class="popup-msg">We've received your enquiry and will get back to you in a short time. Stay tuned!</p>
+    <button class="btn btn-teal popup-close" id="popupClose">Got it →</button>
+  </div>
+</div>
+
+<!-- ==============================
+     NAVBAR
+============================== -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo" aria-label="BANGX Home">BANG<span class="x">X</span></a>
+    <ul class="nav-links" role="list">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-teal nav-cta" aria-label="Start a project">Start a Project</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu" role="menu">
+  <a href="#services" role="menuitem">Services</a>
+  <a href="#portfolio" role="menuitem">Work</a>
+  <a href="#process" role="menuitem">Process</a>
+  <a href="#contact" role="menuitem">Contact</a>
+  <a href="#contact" class="btn btn-teal">Start a Project</a>
+</div>
+
+
+<!-- ==============================
+     HERO
+============================== -->
+<section class="hero" id="hero" aria-label="Hero">
+  <div class="hero-grid container">
+    <div class="hero-left">
+      <div class="hero-tag fade-in">
+        <span class="tag"><span class="dot"></span>Based in Bengaluru, India</span>
+      </div>
+      <h1 class="hero-headline fade-in">
+        We Build<br />
+        <span class="teal">Digital</span><br />
+        Brands That<br />
+        <em style="font-style:normal;color:var(--grey)">Scale.</em>
+      </h1>
+      <p class="hero-sub fade-in">
+        BANGX is Bengaluru's premium creative and marketing agency — crafting bold identities, high-performance websites, and growth-focused digital systems.
+      </p>
+      <div class="hero-ctas fade-in">
+        <a href="#contact" class="btn btn-teal btn-lg">Get a Free Strategy Call →</a>
+        <a href="#portfolio" class="btn btn-outline btn-lg">View Our Work</a>
+      </div>
+      <div class="hero-stats fade-in">
+        <div class="stat-item">
+          <div class="stat-num">Fast<span></span></div>
+          <div class="stat-label">7-14 Days Delivery</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">Standard<span></span></div>
+          <div class="stat-label">Based in Bengaluru</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">From<span></span></div>
+          <div class="stat-label">Rs:4,000</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Visual -->
+    <div class="hero-visual" aria-hidden="true">
+      <!-- Second orbit ring added inline for layered depth -->
+      <div class="orbit-ring-2"><div class="orbit-dot-2"></div></div>
+      <div class="orbit-ring"><div class="orbit-dot"></div></div>
+      <div class="hero-logo-circle">
+        <span class="hero-logo-text">BANG<span class="teal">X</span></span>
+      </div>
+      <div class="float-card float-card-1">
+        <div class="icon">🎨</div>
+        <div>
+          <div style="font-size:13px;font-weight:600;">Brand Identity</div>
+          <div style="font-size:11px;color:var(--grey)">Logo + Branding</div>
+        </div>
+      </div>
+      <div class="float-card float-card-2">
+        <div>🚀</div>
+        <div>
+          <div style="font-size:13px;font-weight:600;">Launch in 7-14 Days</div>
+          <div style="font-size:11px;color:var(--grey)">website Fast delivery</div>
+        </div>
+      </div>
+      <div class="float-card float-card-3">
+        <div class="icon">📈</div>
+        <div>
+          <div style="font-size:13px;font-weight:600;">Social media</div>
+          <div style="font-size:11px;color:var(--grey)">Increase Brand quality</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==============================
+     MARQUEE  (Case 5 — single track, no JS clone)
+============================== -->
+<div class="marquee-section" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-item">Brand Identity <span class="sep"></span></div>
+    <div class="marquee-item">Web Design <span class="sep"></span></div>
+    <div class="marquee-item">UI/UX Design <span class="sep"></span></div>
+    <div class="marquee-item">Social Media <span class="sep"></span></div>
+    <div class="marquee-item">SEO Strategy <span class="sep"></span></div>
+    <div class="marquee-item">Motion Design <span class="sep"></span></div>
+    <div class="marquee-item">Copywriting <span class="sep"></span></div>
+    <div class="marquee-item">Growth Campaigns <span class="sep"></span></div>
+    <div class="marquee-item">Pitch Decks <span class="sep"></span></div>
+    <div class="marquee-item">E-Commerce <span class="sep"></span></div>
+    <div class="marquee-item">Photography Direction <span class="sep"></span></div>
+    <div class="marquee-item">Content Strategy <span class="sep"></span></div>
+    <!-- duplicate set for seamless loop without JS -->
+    <div class="marquee-item">Brand Identity <span class="sep"></span></div>
+    <div class="marquee-item">Web Design <span class="sep"></span></div>
+    <div class="marquee-item">UI/UX Design <span class="sep"></span></div>
+    <div class="marquee-item">Social Media <span class="sep"></span></div>
+    <div class="marquee-item">SEO Strategy <span class="sep"></span></div>
+    <div class="marquee-item">Motion Design <span class="sep"></span></div>
+    <div class="marquee-item">Copywriting <span class="sep"></span></div>
+    <div class="marquee-item">Growth Campaigns <span class="sep"></span></div>
+    <div class="marquee-item">Pitch Decks <span class="sep"></span></div>
+    <div class="marquee-item">E-Commerce <span class="sep"></span></div>
+    <div class="marquee-item">Photography Direction <span class="sep"></span></div>
+    <div class="marquee-item">Content Strategy <span class="sep"></span></div>
+  </div>
+</div>
+
+
+<!-- ==============================
+     SERVICES
+============================== -->
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="services-header">
+      <div>
+        <p class="section-label fade-in">What We Do</p>
+        <h2 class="section-title fade-in">Services Built<br />for <span class="teal">Real Growth</span></h2>
+      </div>
+      <p class="section-sub fade-in">Every service is designed with a single metric in mind: measurable impact on your business. No fluff, no filler.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card featured fade-in">
+        <div>
+          <div class="service-card-icon">📦</div>
+          <h3 class="service-name">The BANGX Growth Pack</h3>
+          <p class="service-desc">Built for startups and small businesses in Bengaluru who want a complete online presence — without hiring 3 different agencies.</p>
+          <div class="service-tags">
+            <span class="service-tag">Brand Identity & Logo Design</span>
+            <span class="service-tag">Website</span>
+            <span class="service-tag">Social Media</span>
+            <span class="service-tag">SEO Ready & Typography</span>
+            <span class="service-tag">Mobile First</span>
+          </div>
+          <div class="service-price">₹9,000 <span>— Full Brand Package</span></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <div style="background:var(--black);border-radius:12px;padding:28px;border:1px solid var(--border);">
+            <div style="font-size:12px;color:var(--grey);letter-spacing:1px;text-transform:uppercase;margin-bottom:16px;">Included in Package</div>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+              <li style="display:flex;gap:10px;align-items:center;font-size:14px;"><span style="color:var(--teal)">✓</span> 3 initial logo concepts + brand style guide</li>
+              <li style="display:flex;gap:10px;align-items:center;font-size:14px;"><span style="color:var(--teal)">✓</span> Business website (up to 5 pages, mobile-first)</li>
+              <li style="display:flex;gap:10px;align-items:center;font-size:14px;"><span style="color:var(--teal)">✓</span> Contact form with working backend</li>
+              <li style="display:flex;gap:10px;align-items:center;font-size:14px;"><span style="color:var(--teal)">✓</span> Instagram & Facebook profile setup</li>
+              <li style="display:flex;gap:10px;align-items:center;font-size:14px;"><span style="color:var(--teal)">✓</span> 12 branded posts + captions (first month)</li>
+              <li style="display:flex;gap:10px;align-items:center;font-size:14px;"><span style="color:var(--teal)">✓</span> Basic on-page SEO setup</li>
+              <li style="display:flex;gap:10px;align-items:center;font-size:14px;"><span style="color:var(--teal)">✓</span> All file formats handed over (SVG, PNG, AI)</li>
+              <li style="display:flex;gap:10px;align-items:center;font-size:14px;"><span style="color:var(--teal)">✓</span> 2 revision rounds included</li>
+              <li style="display:flex;gap:10px;align-items:center;font-size:14px;"><span style="color:var(--teal)">✓</span> Delivered in 10–14 days</li>
+            </ul>
+          </div>
+          <a href="#contact" class="btn btn-teal">Start Your Brand →</a>
+        </div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-card-icon">💻</div>
+        <h3 class="service-name">Web Design & Development</h3>
+        <p class="service-desc">Clean, fast and built to convert. We design and develop custom websites that don't just look great — they generate leads, build trust, and load in under 2 seconds.</p>
+        <div class="service-tags">
+          <span class="service-tag">Custom Design</span>
+          <span class="service-tag">Responsive</span>
+          <span class="service-tag">SEO-ready</span>
+          <span class="service-tag">CMS Integration</span>
+          <span class="service-tag">Landing page</span>
+          <span class="service-tag">E-commerce</span>
+        </div>
+        <div class="service-price">₹4,000 <span>— Starting price</span></div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-card-icon">📱</div>
+        <h3 class="service-name">Social Media & Growth</h3>
+        <p class="service-desc">Consistent, branded content that builds audiences and drives DMs. We handle strategy, content calendars, copywriting, and design.</p>
+        <div class="service-tags">
+          <span class="service-tag">Instagram</span>
+          <span class="service-tag">Facebook</span>
+          <span class="service-tag">LinkedIn</span>
+          <span class="service-tag">Content Calendar</span>
+          <span class="service-tag">Analytics</span>
+        </div>
+        <div class="service-price">₹3,000 <span>/ month</span></div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-card-icon">🎨</div>
+        <h3 class="service-name">Brand Identity & Logo</h3>
+        <p class="service-desc">Your logo is the face of your business. We design logos and complete brand kits that look professional, build trust, and work across every platform.</p>
+        <div class="service-tags">
+          <span class="service-tag">Logo Design</span>
+          <span class="service-tag">Brand Guidelines</span>
+          <span class="service-tag">Color System</span>
+          <span class="service-tag">Typography</span>
+        </div>
+        <div class="service-price">₹2,000 <span>Starting price</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==============================
+     PORTFOLIO  (Case 1 — Image Sliders)
+============================== -->
+<section class="portfolio-section" id="portfolio">
+  <div class="container">
+    <div class="portfolio-header">
+      <p class="section-label fade-in">Selected Work</p>
+      <h2 class="section-title fade-in">Results That<br /><span class="teal">Speak for Themselves</span></h2>
+      <p class="section-sub fade-in">A curated look at brands we've transformed. Every project is a partnership built on strategy, creativity, and accountability.</p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <!-- Project 1 -->
+      <div class="portfolio-card fade-in" data-project="0">
+        <div class="portfolio-slider">
+          <div class="slider-track" id="slider-track-0">
+            <img src="{{ url_for('static', filename='images/project1/img1.jpg') }}" alt="MindForge Academy 1" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project1/img2.jpg') }}" alt="MindForge Academy 2" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project1/img3.jpg') }}" alt="MindForge Academy 3" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project1/img4.jpg') }}" alt="MindForge Academy 4" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project1/img5.jpg') }}" alt="MindForge Academy 5" loading="lazy" />
+          </div>
+          <button class="slider-btn slider-prev" onclick="slideProject(0,-1)" aria-label="Previous">&#8592;</button>
+          <button class="slider-btn slider-next" onclick="slideProject(0,1)" aria-label="Next">&#8594;</button>
+          <div class="slider-dots" id="slider-dots-0">
+            <span class="dot active" onclick="goToSlide(0,0)"></span>
+            <span class="dot" onclick="goToSlide(0,1)"></span>
+            <span class="dot" onclick="goToSlide(0,2)"></span>
+            <span class="dot" onclick="goToSlide(0,3)"></span>
+            <span class="dot" onclick="goToSlide(0,4)"></span>
+          </div>
+        </div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-type">Coaching & Consulting</div>
+          <div class="portfolio-name">MindForge Academy</div>
+          <div class="portfolio-result">Brand + Website + ₹12L in course sales within 60 days</div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="portfolio-card fade-in" data-project="1">
+        <div class="portfolio-slider">
+          <div class="slider-track" id="slider-track-1">
+            <img src="{{ url_for('static', filename='images/project2/img1.jpg') }}" alt="Ember and Co 1" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project2/img2.jpg') }}" alt="Ember and Co 2" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project2/img3.jpg') }}" alt="Ember and Co 3" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project2/img4.jpg') }}" alt="Ember and Co 4" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project2/img5.jpg') }}" alt="Ember and Co 5" loading="lazy" />
+          </div>
+          <button class="slider-btn slider-prev" onclick="slideProject(1,-1)" aria-label="Previous">&#8592;</button>
+          <button class="slider-btn slider-next" onclick="slideProject(1,1)" aria-label="Next">&#8594;</button>
+          <div class="slider-dots" id="slider-dots-1">
+            <span class="dot active" onclick="goToSlide(1,0)"></span>
+            <span class="dot" onclick="goToSlide(1,1)"></span>
+            <span class="dot" onclick="goToSlide(1,2)"></span>
+            <span class="dot" onclick="goToSlide(1,3)"></span>
+            <span class="dot" onclick="goToSlide(1,4)"></span>
+          </div>
+        </div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-type">Food & Hospitality</div>
+          <div class="portfolio-name">Ember & Co.</div>
+          <div class="portfolio-result">Complete rebrand + 280% increase in Instagram reach</div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="portfolio-card fade-in" data-project="2">
+        <div class="portfolio-slider">
+          <div class="slider-track" id="slider-track-2">
+            <img src="{{ url_for('static', filename='images/project3/img1.jpg') }}" alt="IronRoot Fitness 1" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project3/img2.jpg') }}" alt="IronRoot Fitness 2" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project3/img3.jpg') }}" alt="IronRoot Fitness 3" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project3/img4.jpg') }}" alt="IronRoot Fitness 4" loading="lazy" />
+            <img src="{{ url_for('static', filename='images/project3/img5.jpg') }}" alt="IronRoot Fitness 5" loading="lazy" />
+          </div>
+          <button class="slider-btn slider-prev" onclick="slideProject(2,-1)" aria-label="Previous">&#8592;</button>
+          <button class="slider-btn slider-next" onclick="slideProject(2,1)" aria-label="Next">&#8594;</button>
+          <div class="slider-dots" id="slider-dots-2">
+            <span class="dot active" onclick="goToSlide(2,0)"></span>
+            <span class="dot" onclick="goToSlide(2,1)"></span>
+            <span class="dot" onclick="goToSlide(2,2)"></span>
+            <span class="dot" onclick="goToSlide(2,3)"></span>
+            <span class="dot" onclick="goToSlide(2,4)"></span>
+          </div>
+        </div>
+        <div class="portfolio-overlay">
+          <div class="portfolio-type">Health & Fitness</div>
+          <div class="portfolio-name">IronRoot Fitness</div>
+          <div class="portfolio-result">Launch campaign + 500+ memberships in 90 days</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ==============================
+     WHY BANGX
+============================== -->
+<section class="why-section" id="why">
+  <div class="container">
+    <div style="max-width:600px;">
+      <p class="section-label fade-in">Why BANG-X</p>
+      <h2 class="section-title fade-in">The Agency That<br /><span class="teal">Actually Delivers</span></h2>
+      <p class="section-sub fade-in">Most agencies overpromise and underdeliver. We're built differently — lean, strategic, and obsessed with outcomes.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-in">
+        <div class="why-num">01</div>
+        <h3 class="why-title">Strategy Before Design</h3>
+        <p class="why-desc">Every project begins with a deep dive into your business model, target audience, and competitive landscape. We don't design for aesthetics — we design for outcomes.</p>
+      </div>
+      <div class="why-card fade-in">
+        <div class="why-num">02</div>
+        <h3 class="why-title">Speed Without Compromise</h3>
+        <p class="why-desc">We've built a system that delivers high-quality work fast. First brand concepts in 48 hours. Full websites in 2 weeks. Speed is part of the product.</p>
+      </div>
+      <div class="why-card fade-in">
+        <div class="why-num">03</div>
+        <h3 class="why-title">Bengaluru-Native Insight</h3>
+        <p class="why-desc">We understand the startup ecosystem here. The investors, the culture, the price sensitivity of the Indian market. We build brands that resonate locally and scale globally.</p>
+      </div>
+      <div class="why-card fade-in">
+        <div class="why-num">04</div>
+        <h3 class="why-title">Results are Non-Negotiable</h3>
+        <p class="why-desc">We track metrics that matter: leads, conversions, revenue. Our work isn't done when the design is approved — it's done when your numbers move.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==============================
+     PROCESS
+============================== -->
+<section class="process-section" id="process">
+  <div class="container">
+    <div class="process-header">
+      <p class="section-label fade-in">How It Works</p>
+      <h2 class="section-title fade-in">From <span class="teal">Brief</span> to <span class="teal">Launch</span></h2>
+      <p class="section-sub fade-in">A structured, transparent process that keeps you in control at every step — and gets you live faster than you expect.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step fade-in">
+        <div class="step-num">01</div>
+        <h3 class="step-title">Discovery Call</h3>
+        <p class="step-desc">We spend 45 minutes understanding your business goals, target audience, competition, and vision.</p>
+      </div>
+      <div class="process-step fade-in">
+        <div class="step-num">02</div>
+        <h3 class="step-title">Strategy & Proposal</h3>
+        <p class="step-desc">Within 48 hours, you receive a tailored proposal: scope, timeline, pricing, and our strategic rationale.</p>
+      </div>
+      <div class="process-step fade-in">
+        <div class="step-num">03</div>
+        <h3 class="step-title">Design & Build</h3>
+        <p class="step-desc">You have to Pay 35% upfront for immediate kickoff. We'll deliver concepts, prototypes, and builds with regular updated at every step.</p>
+      </div>
+      <div class="process-step fade-in">
+        <div class="step-num">04</div>
+        <h3 class="step-title">Launch & Grow</h3>
+        <p class="step-desc">We support your launch, monitor early performance, and stay available for 30 days post-delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==============================
+     CONTACT
+============================== -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <p class="contact-label section-label fade-in">Get in Touch</p>
+        <h2 class="contact-title fade-in">Let's Build<br />Something <span class="teal">Great</span></h2>
+        <p class="contact-sub fade-in">Ready to transform your brand or launch a new venture? Drop us a message and we'll respond within 24 hours.</p>
+
+        <div class="contact-details fade-in">
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <strong>Location</strong>
+              Kengeri, Bengaluru, Karnataka — 560074
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-text">
+              <strong>Email</strong>
+              bangxagency@gmail.com
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-text">
+              <strong>Phone</strong>
+              +91 78924 65337
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div class="contact-item-text">
+              <strong>Working Hours</strong>
+              Mon–Sat, 9:00 AM – 7:00 PM IST
+            </div>
+          </div>
+        </div>
+
+        <a href="https://www.instagram.com/bangx.agency" target="_blank" rel="noopener" class="instagram-cta fade-in">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Follow-@bangx.agency on Instagram
+        </a>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="fade-in">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" placeholder="Arjun Sharma" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="arjun@company.com" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="" disabled selected>Select a service</option>
+                <option value="Brand Identity System">Brand Identity System</option>
+                <option value="Web Design & Development">Web Design & Development</option>
+                <option value="Social Media & Growth">Social Media & Growth</option>
+                <option value="Performance Marketing">Performance Marketing</option>
+                <option value="Full Growth Package">Full Growth Package</option>
+                <option value="Other">Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Tell Us About Your Project *</label>
+            <textarea id="message" name="message" placeholder="Briefly describe your business, what you're looking to achieve, and any deadlines or specific requirements..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-teal btn-lg form-submit" id="submitBtn">
+            Send Message →
+          </button>
+
+          <div id="formStatus" class="form-status" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==============================
+     FOOTER
+============================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-logo">BANG<span class="teal">X</span></div>
+    <p class="footer-tagline">Built in Bengaluru. Built for growth.</p>
+    <ul class="footer-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://instagram.com/bangx.agency" target="_blank" rel="noopener">Instagram</a></li>
+    </ul>
+    <p class="footer-copy">© 2026 BANGX Creative Agency. All rights reserved. Made with ♥ in Bengaluru, India.</p>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</body>
+</html>
